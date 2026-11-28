@@ -150,6 +150,16 @@ Questions, ideas, or just saying hello: the wander the dev Discord, <https://dis
 
 Privacy: what the app stores and what it sends is set out in [PRIVACY.md](PRIVACY.md).
 
+## Where it comes from
+
+Time began as a fork of [Fossify Clock](https://github.com/FossifyOrg/Clock) (GPL-3.0), and its
+history is kept in this repository. From it come the alarm and timer models, the arithmetic of
+repeat days, the stopwatch's laps, the list of world-clock cities, and the way the ringing sound
+loops on the alarm volume. Its screens and its shared library were replaced: the screens are
+Mudita's MMD, laid out after the Kompakt's own Alarm app, and the part that sets alarms and
+rings them is the one from [Medicine](https://github.com/wanderwildwood/fukuyaku), which keeps
+a record of anything that did not ring.
+
 ## License
 
 GPL-3.0-only. See [LICENSE](LICENSE).
@@ -167,13 +177,3 @@ You should have received a copy of the GNU General Public License along with thi
 not, see <https://www.gnu.org/licenses/>.
 
 Icons are from Material Symbols, Apache 2.0.
-
-## Where it comes from
-
-Time began as a fork of [Fossify Clock](https://github.com/FossifyOrg/Clock) (GPL-3.0), and its
-history is kept in this repository. From it come the alarm and timer models, the arithmetic of
-repeat days, the stopwatch's laps, the list of world-clock cities, and the way the ringing sound
-loops on the alarm volume. Its screens and its shared library were replaced: the screens are
-Mudita's MMD, laid out after the Kompakt's own Alarm app, and the part that sets alarms and
-rings them is the one from [Medicine](https://github.com/wanderwildwood/fukuyaku), which keeps
-a record of anything that did not ring.
